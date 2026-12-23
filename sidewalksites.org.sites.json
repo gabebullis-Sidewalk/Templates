@@ -1,0 +1,24 @@
+{
+  "providerId": "sidewalksites.org",
+  "providerName": "Sidewalk Sites",
+  "serviceId": "sites",
+  "serviceName": "Site addresses",
+  "version": 1,
+  "logoUrl": "https://partners.sidewalksites.org/domain-connect-logo.svg",
+  "description": "Points every name under one subdomain (like *.sites) at the websites an agency builds for its clients. Only that one record is added; the domain itself and every other record stay as they are.",
+  "variableDescription": "%target%: the agency's own label under localsitesapp.com (12 letters and digits).",
+  "hostRequired": true,
+  "shared": true,
+  "sharedProviderName": true,
+  "syncBlock": false,
+  "syncPubKeyDomain": "sidewalksites.org",
+  "syncRedirectDomain": "localsitesapp.com",
+  "records": [
+    {
+      "type": "CNAME",
+      "host": "*",
+      "pointsTo": "h-%target%.localsitesapp.com",
+      "ttl": 3600
+    }
+  ]
+}
